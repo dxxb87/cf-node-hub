@@ -1,0 +1,12 @@
+name = "cf-node-hub"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+# 先运行: wrangler kv namespace create NODE_KV，把输出的 id 填到下面
+[[kv_namespaces]]
+binding = "NODE_KV"
+id = "REPLACE_WITH_YOUR_KV_ID"
+
+[vars]
+# TOKEN 在部署后到 CF 面板 Settings > Variables 里改成 Secret，不要明文提交到仓库
+# TOKEN = "改成一个长随机字符串"
