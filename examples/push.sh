@@ -10,8 +10,8 @@
 #   @reboot sleep 30 && /path/push.sh -f /path/links.txt
 set -u
 
-HUB="${HUB:-https://cf-node-hub.dxxb87.workers.dev}"
-TOKEN="${TOKEN:-在这里填你的TOKEN}"
+HUB="${HUB:-https://cf-node-hub.YOUR_SUBDOMAIN.workers.dev}"
+TOKEN="${TOKEN:-YOUR_TOKEN_HERE}"
 SOURCE="${SOURCE:-$(hostname 2>/dev/null || echo unknown)}"
 
 # 收集链接：参数 / 文件 / 标准输入

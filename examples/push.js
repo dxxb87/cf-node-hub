@@ -9,8 +9,8 @@
 const fs = require("fs");
 const os = require("os");
 
-const HUB = process.env.HUB || "https://cf-node-hub.dxxb87.workers.dev";
-const TOKEN = process.env.TOKEN || "在这里填你的TOKEN";
+const HUB = process.env.HUB || "https://cf-node-hub.YOUR_SUBDOMAIN.workers.dev";
+const TOKEN = process.env.TOKEN || "YOUR_TOKEN_HERE";
 const SOURCE = process.env.SOURCE || os.hostname() || "unknown";
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));

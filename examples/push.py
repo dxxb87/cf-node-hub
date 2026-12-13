@@ -7,8 +7,8 @@
 # 环境变量可覆盖：HUB / TOKEN / SOURCE（SOURCE 默认主机名，每台/每个机器人固定用一个名字）
 import json, os, socket, sys, time, urllib.request, urllib.error
 
-HUB = os.environ.get("HUB", "https://cf-node-hub.dxxb87.workers.dev")
-TOKEN = os.environ.get("TOKEN", "在这里填你的TOKEN")
+HUB = os.environ.get("HUB", "https://cf-node-hub.YOUR_SUBDOMAIN.workers.dev")
+TOKEN = os.environ.get("TOKEN", "YOUR_TOKEN_HERE")
 SOURCE = os.environ.get("SOURCE", socket.gethostname() or "unknown")
 
 
